@@ -1,6 +1,12 @@
-#Create 32-bit executable for fib.c by using the gcc flags as mentioned in the PDF
-all:
-	gcc -m32 -no-pie -nostdlib -o fib fib.c
-#Provide the command for cleanup
+CC = gcc
+CFLAGS = -m32 -no-pie -nostdlib
+
+TARGET = fib
+
+all: $(TARGET)
+
+$(TARGET): fib.c
+	$(CC) $(CFLAGS) fib.c -o $(TARGET)
+
 clean:
-	-@rm -f fib
+	rm -f $(TARGET)
