@@ -206,10 +206,3 @@ For Assignment 2, remove the executable created by the manual compile command:
 ```bash
 rm -f Assignment_2/simple-shell
 ```
-
-## Notes
-
-- These are focused assignment implementations, not production-ready replacements for a full Unix shell, operating-system scheduler, or system ELF loader.
-- The Assignment 2 shell implements a limited command syntax; it does not aim to provide the full set of features available in shells such as Bash.
-- The ELF loaders target 32-bit little-endian x86 ELF executables and rely on Linux memory-mapping and signal behavior.
-- Build each assignment separately and consult the PDF brief or design document included in its folder for assignment-specific requirements.
